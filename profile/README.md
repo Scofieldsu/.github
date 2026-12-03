@@ -1,16 +1,135 @@
-## Hi there 👋
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Scofieldsu/.github/main/profile/assets/header-dark.svg">
+  <img src="https://raw.githubusercontent.com/Scofieldsu/.github/main/profile/assets/header-light.svg" width="100%" alt="ScofieldYu：把难用的东西，做成双击就能用的样子。高筑墙，广积粮，缓称王。">
+</picture>
 
-<!--
-**Scofieldsu/.github** is a ✨ _special_ ✨ repository because its `profile/README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <a href="https://scofieldsu.github.io/"><img src="https://img.shields.io/badge/Blog-scofieldsu.github.io-2f2b26?style=flat-square&logo=hexo&logoColor=white" alt="Blog"></a>
+  <img src="https://img.shields.io/badge/Based_in-HangZhou-6366f1?style=flat-square" alt="Based in HangZhou">
+  <a href="https://github.com/Scofieldsu?tab=repositories"><img src="https://img.shields.io/badge/GitHub-since_2016-bb2838?style=flat-square&logo=github&logoColor=white" alt="GitHub since 2016"></a>
+</p>
 
-Here are some ideas to get you started:
+<p align="center">
+  你好，我是 Scofield，日常写测试平台和开发者工具。<br>
+  最在意的是「拿到手就能用」：一个 exe、一张便利贴、一套复制过去就能跑的主题。
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<br>
+
+<h3 align="center">最近半年做的东西</h3>
+<p align="center"><sub>RECENT WORK</sub></p>
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Scofieldsu/minio-yu"><img src="https://raw.githubusercontent.com/Scofieldsu/.github/main/profile/assets/projects/minio-yu.webp" alt="MinIO Yu 的文件存储页面"></a>
+      <h3><a href="https://github.com/Scofieldsu/minio-yu">MinIO Yu</a></h3>
+      <p><b>下载一个 exe，双击就有自己的文件存储。</b></p>
+      <p>基于 MinIO 的私有存储，自带中文控制台：在线预览、分享链接、回收站、用户权限，服务启停也在网页里。S3 接口照常可用，现有脚本不用改。</p>
+      <p>
+        <img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white" alt="Go">
+        <img src="https://img.shields.io/badge/Vue_3-42b883?style=flat-square&logo=vuedotjs&logoColor=white" alt="Vue 3">
+        <a href="https://github.com/Scofieldsu/minio-yu/releases"><img src="https://img.shields.io/github/v/release/Scofieldsu/minio-yu?include_prereleases&style=flat-square&label=release&color=6366f1" alt="Release"></a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Scofieldsu/tiny-sticky"><img src="https://raw.githubusercontent.com/Scofieldsu/.github/main/profile/assets/projects/tiny-sticky.webp" alt="Tiny Sticky 贴在 Windows 桌面右下角"></a>
+      <h3><a href="https://github.com/Scofieldsu/tiny-sticky">Tiny Sticky</a></h3>
+      <p><b>贴在共用 Windows 机器桌面上的服务便利贴。</b></p>
+      <p>每 5 秒对照服务清单扫一遍端口：哪个服务挂了、谁占着清单外的端口，抬头就能看到；连续异常再推到钉钉或 Teams。单个 exe，不到 200 KB。</p>
+      <p>
+        <img src="https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt="C#">
+        <img src="https://img.shields.io/badge/.NET_Framework-4.8-512BD4?style=flat-square" alt=".NET Framework 4.8">
+        <a href="https://github.com/Scofieldsu/tiny-sticky/releases"><img src="https://img.shields.io/github/v/release/Scofieldsu/tiny-sticky?style=flat-square&label=release&color=f59e0b" alt="Release"></a>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Scofieldsu/at-web"><img src="https://raw.githubusercontent.com/Scofieldsu/.github/main/profile/assets/projects/at-web.webp" alt="AT Web 控制台在四套主题下的页面"></a>
+      <h3><a href="https://github.com/Scofieldsu/at-web">AT Web</a></h3>
+      <p><b>通用自动化测试平台框架，克隆下来就能跑。</b></p>
+      <p>24 个页面、四套主题、SSE 实时日志，任务从排队一路跑到出报告。执行能力抽象成可插拔的引擎接口，接入真实能力只需实现一个类。</p>
+      <p>
+        <img src="https://img.shields.io/badge/Vue_3-42b883?style=flat-square&logo=vuedotjs&logoColor=white" alt="Vue 3">
+        <img src="https://img.shields.io/badge/TypeScript-3178c6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
+        <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white" alt="Flask">
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Scofieldsu/at-web-theme-kit"><img src="https://raw.githubusercontent.com/Scofieldsu/.github/main/profile/assets/projects/at-web-theme-kit.webp" alt="总览页在四套主题之间切换"></a>
+      <h3><a href="https://github.com/Scofieldsu/at-web-theme-kit">at-web-theme-kit</a></h3>
+      <p><b>能直接复刻的控制台设计系统。</b></p>
+      <p>从 AT Web 里抽出来的四套主题：6 篇设计文档、72 个可拷贝素材，外加一个 <code>pnpm dev</code> 就能跑的起步工程。新项目第一天就有完整的外观。</p>
+      <p>
+        <img src="https://img.shields.io/badge/CSS_Variables-264de4?style=flat-square&logo=css&logoColor=white" alt="CSS Variables">
+        <img src="https://img.shields.io/badge/Ant_Design_Vue-1677ff?style=flat-square&logo=antdesign&logoColor=white" alt="Ant Design Vue">
+        <img src="https://img.shields.io/badge/themes-4-6366f1?style=flat-square" alt="4 themes">
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <a href="https://github.com/Scofieldsu/popmart-blindbox"><img src="https://raw.githubusercontent.com/Scofieldsu/.github/main/profile/assets/projects/mengzhua.jpg" width="100%" alt="萌爪卡盒的豪华盒开出隐藏款的四个时刻"></a>
+      <h3><a href="https://github.com/Scofieldsu/popmart-blindbox">萌爪卡盒</a>&nbsp;<img src="https://img.shields.io/badge/开发中-6_%2F_8_阶段-ec4899?style=flat-square" alt="开发中，第 6 / 8 阶段"></h3>
+      <p><b>原创动物卡片盲盒，一个 Android 单机小游戏。</b></p>
+      <p>花爪爪币开盲盒、收集萌猫卡片、摆上展示墙产币，集齐一个系列就能领养一只 Q 版宠物。卡面用 Canvas 叠反光、镭射和金箔流光；three.js 搭三档开盒舞台，WebGL 不可用时自动降级成 2D。游戏逻辑全是纯函数，658 个单测、148 个截图测试。</p>
+      <p>
+        <img src="https://img.shields.io/badge/TypeScript-3178c6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
+        <img src="https://img.shields.io/badge/three.js-000000?style=flat-square&logo=threedotjs&logoColor=white" alt="three.js">
+        <img src="https://img.shields.io/badge/Preact-673ab8?style=flat-square&logo=preact&logoColor=white" alt="Preact">
+        <img src="https://img.shields.io/badge/Vitest-6e9f18?style=flat-square&logo=vitest&logoColor=white" alt="Vitest">
+        <img src="https://img.shields.io/badge/Playwright-2ead33?style=flat-square" alt="Playwright">
+      </p>
+    </td>
+  </tr>
+</table>
+
+<br>
+
+<h3 align="center">一套设计语言</h3>
+<p align="center"><sub>DESIGN SYSTEM</sub></p>
+
+<p align="center">
+  <a href="https://github.com/Scofieldsu/at-web-theme-kit"><img src="https://raw.githubusercontent.com/Scofieldsu/.github/main/profile/assets/themes.svg" width="100%" alt="四套主题：晴空、曜石、水墨、绯红"></a>
+</p>
+
+<p align="center">
+  AT Web 和 MinIO Yu 用的是同一套主题：页面只引用 CSS 变量，换主题只换值。<br>
+  <sub>颜色是信息，不是装饰 · 层级靠线，不靠阴影 · 状态外露，不用点进去就知道哪里要看</sub>
+</p>
+
+<br>
+
+<h3 align="center">常用技术</h3>
+<p align="center"><sub>TOOLBOX</sub></p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py%2Cflask%2Cvue%2Cts%2Cvite%2Cless%2Cgo%2Ccs%2Cdotnet%2Cthreejs%2Cgithubactions%2Cgit&perline=12&theme=dark">
+    <img src="https://skillicons.dev/icons?i=py,flask,vue,ts,vite,less,go,cs,dotnet,threejs,githubactions,git&perline=12&theme=light" alt="Python, Flask, Vue, TypeScript, Vite, Less, Go, C#, .NET, three.js, GitHub Actions, Git">
+  </picture>
+</p>
+
+<br>
+
+<h3 align="center">最近在研究</h3>
+<p align="center"><sub>EXPLORING</sub></p>
+
+<p align="center">
+  让 AI 编程 Agent 按工程方法干活，以及能自己托管的基础设施。<br>
+  <a href="https://github.com/obra/superpowers">superpowers</a> ·
+  <a href="https://github.com/garrytan/gstack">gstack</a> ·
+  <a href="https://github.com/tt-a1i/archify">archify</a> ·
+  <a href="https://github.com/deepseek-ai/deepseek-harness">DeepSeek Harness</a> ·
+  <a href="https://github.com/yetone/magpie">magpie</a> ·
+  <a href="https://github.com/rustfs/rustfs">RustFS</a>
+</p>
+
+<br>
+
+<p align="center">
+  <a href="https://scofieldsu.github.io/">博客</a> ·
+  <a href="https://github.com/Scofieldsu?tab=repositories">全部仓库</a> ·
+  <a href="https://github.com/Scofieldsu?tab=stars">我的 Star</a>
+</p>
