@@ -10,13 +10,13 @@
 </p>
 
 <p align="center">
-  你好，我是 Scofield，日常写测试平台和开发者工具。<br>
+  你好，我是 Scofield，日常写测试平台和开发者工具，做自动化测试和AI Native测试。<br>
   最在意的是「拿到手就能用」：一个 exe、一张便利贴、一套复制过去就能跑的主题。
 </p>
 
 <br>
 
-<h3 align="center">最近半年做的东西</h3>
+<h3 align="center">最近做的东西</h3>
 <p align="center"><sub>RECENT WORK</sub></p>
 
 <table>
