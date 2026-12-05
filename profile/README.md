@@ -14,14 +14,8 @@
   最在意的是「拿到手就能用」：一个 exe、一张便利贴、一套复制过去就能跑的主题。
 </p>
 
-<br>
-
-<h3 align="center">我的简历</h3>
-<p align="center"><sub>RESUME</sub></p>
-
 <p align="center">
-  <a href="https://scofieldsu.github.io/resume-deck/">翻页简历</a> ·
-  <a href="https://scofieldsu.github.io/resume-deck/a4.html">A4 简历</a>
+  <b>我的简历</b> <sub>RESUME</sub>：<a href="https://scofieldsu.github.io/resume-deck/">翻页简历</a> · <a href="https://scofieldsu.github.io/resume-deck/a4.html">A4 简历</a>
 </p>
 
 <br>
