@@ -15,7 +15,7 @@
 </p>
 
 <p align="center">
-  <b>我的简历</b> <sub>RESUME</sub>：<a href="https://scofieldsu.github.io/resume-deck/">翻页简历</a> · <a href="https://scofieldsu.github.io/resume-deck/a4.html">A4 简历</a>
+  <b>我的简历</b>：<a href="https://scofieldsu.github.io/resume-deck/">翻页简历</a> · <a href="https://scofieldsu.github.io/resume-deck/a4.html">A4 简历</a>
 </p>
 
 <br>
