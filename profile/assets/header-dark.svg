@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380" role="img" aria-labelledby="title desc">
   <title id="title">ScofieldYu</title>
-  <desc id="desc">把难用的东西，做成双击就能用的样子。高筑墙，广积粮，缓称王。</desc>
+  <desc id="desc">用产品思维坚持交付高质量好用的平台/工具/AI实践。高筑墙，广积粮，缓称王。</desc>
   <defs>
     <clipPath id="frame"><rect width="1200" height="380" rx="24"/></clipPath>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
@@ -110,7 +110,7 @@
     <text class="mono" x="96" y="104" font-size="15" letter-spacing="3.5" fill="#8b8cff">BUILDING IN HANGZHOU · SINCE 2016</text>
   </g>
   <text class="sans rise" style="animation-delay:.1s" x="70" y="196" font-size="92" font-weight="800" letter-spacing="-1.5" fill="url(#name)">ScofieldYu</text>
-  <text class="sans rise" style="animation-delay:.22s" x="74" y="250" font-size="28" fill="#e2e8f5" fill-opacity=".82">把难用的东西，做成双击就能用的样子。</text>
+  <text class="sans rise" style="animation-delay:.22s" x="74" y="250" font-size="28" fill="#e2e8f5" fill-opacity=".82">用产品思维坚持交付高质量好用的平台/工具/AI实践。</text>
 
   <g class="sans rise" style="animation-delay:.34s" font-size="16" text-anchor="middle" fill="#c7d2fe">
     <g fill="#7c80f7" fill-opacity=".1" stroke="#7c80f7" stroke-opacity=".38">

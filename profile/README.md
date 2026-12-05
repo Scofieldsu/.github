@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Scofieldsu/.github/main/profile/assets/header-dark.svg">
-  <img src="https://raw.githubusercontent.com/Scofieldsu/.github/main/profile/assets/header-light.svg" width="100%" alt="ScofieldYu：把使用起来不方便的东西，做成双击就能用的样子。高筑墙，广积粮，缓称王。">
+  <img src="https://raw.githubusercontent.com/Scofieldsu/.github/main/profile/assets/header-light.svg" width="100%" alt="ScofieldYu：用产品思维坚持交付高质量好用的平台/工具/AI实践。高筑墙，广积粮，缓称王。">
 </picture>
 
 <p align="center">
@@ -12,6 +12,16 @@
 <p align="center">
   你好，我是 Scofield，日常写测试平台和开发者工具，做自动化测试和AI Native测试。<br>
   最在意的是「拿到手就能用」：一个 exe、一张便利贴、一套复制过去就能跑的主题。
+</p>
+
+<br>
+
+<h3 align="center">我的简历</h3>
+<p align="center"><sub>RESUME</sub></p>
+
+<p align="center">
+  <a href="https://scofieldsu.github.io/resume-deck/">翻页简历</a> ·
+  <a href="https://scofieldsu.github.io/resume-deck/a4.html">A4 简历</a>
 </p>
 
 <br>
