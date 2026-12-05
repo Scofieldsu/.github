@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Scofieldsu/.github/main/profile/assets/header-dark.svg">
-  <img src="https://raw.githubusercontent.com/Scofieldsu/.github/main/profile/assets/header-light.svg" width="100%" alt="ScofieldYu：把难用的东西，做成双击就能用的样子。高筑墙，广积粮，缓称王。">
+  <img src="https://raw.githubusercontent.com/Scofieldsu/.github/main/profile/assets/header-light.svg" width="100%" alt="ScofieldYu：把使用起来不方便的东西，做成双击就能用的样子。高筑墙，广积粮，缓称王。">
 </picture>
 
 <p align="center">
