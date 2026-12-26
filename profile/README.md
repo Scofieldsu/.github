@@ -74,10 +74,10 @@
   </tr>
   <tr>
     <td colspan="2" valign="top">
-      <a href="https://github.com/Scofieldsu/popmart-blindbox"><img src="https://raw.githubusercontent.com/Scofieldsu/.github/main/profile/assets/projects/mengzhua.jpg" width="100%" alt="萌爪卡盒的豪华盒开出隐藏款的四个时刻"></a>
-      <h3><a href="https://github.com/Scofieldsu/popmart-blindbox">萌爪卡盒</a>&nbsp;<img src="https://img.shields.io/badge/开发中-6_%2F_8_阶段-ec4899?style=flat-square" alt="开发中，第 6 / 8 阶段"></h3>
+      <a href="https://github.com/Scofieldsu/mengzhua-cards"><img src="https://raw.githubusercontent.com/Scofieldsu/.github/main/profile/assets/projects/mengzhua.jpg" width="100%" alt="萌爪卡盒的豪华盒开出隐藏款的四个时刻"></a>
+      <h3><a href="https://github.com/Scofieldsu/mengzhua-cards">萌爪卡盒</a>&nbsp;<img src="https://img.shields.io/badge/已完成-8_%2F_8_阶段-22c55e?style=flat-square" alt="已完成，8 / 8 阶段"></h3>
       <p><b>原创动物卡片盲盒，一个 Android 单机小游戏。</b></p>
-      <p>花爪爪币开盲盒、收集萌猫卡片、摆上展示墙产币，集齐一个系列就能领养一只 Q 版宠物。卡面用 Canvas 叠反光、镭射和金箔流光；three.js 搭三档开盒舞台，WebGL 不可用时自动降级成 2D。游戏逻辑全是纯函数，658 个单测、148 个截图测试。</p>
+      <p>花爪爪币开盲盒、收集萌猫卡片、摆上展示墙产币，集齐一个系列就能领养一只 Q 版宠物。卡面用 Canvas 叠反光、镭射和金箔流光；three.js 搭三档开盒舞台，WebGL 不可用时自动降级成 2D。游戏逻辑全是纯函数，720 个单测、148 个截图测试。</p>
       <p>
         <img src="https://img.shields.io/badge/TypeScript-3178c6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
         <img src="https://img.shields.io/badge/three.js-000000?style=flat-square&logo=threedotjs&logoColor=white" alt="three.js">
