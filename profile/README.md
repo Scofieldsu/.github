@@ -26,30 +26,33 @@
 <table>
   <tr>
     <td width="33%" valign="top">
+      <a href="https://github.com/Scofieldsu/agent-interrupt-eval"><img src="https://raw.githubusercontent.com/Scofieldsu/agent-interrupt-eval/main/docs/images/banner.svg" alt="Agent 中断恢复评测的横幅"></a>
       <h3><a href="https://github.com/Scofieldsu/agent-interrupt-eval">Agent 中断恢复评测</a></h3>
-      <p><b>发消息发到一半被打断，说「继续」会不会再发一遍？</b></p>
-      <p>启动真实的 Claude Code 和 Codex，在准确的那一刻打断，恢复后只看账本判分。能查到发没发过，就几乎不重复；查不到，一个照发，一个停下来问。</p>
+      <p><b>做到一半被打断，说「继续」会不会再做一遍？</b></p>
+      <p>真实的 Claude Code 和 Codex，发消息、退款、写文件，在准确的那一刻打断，恢复后只看账本。能查就几乎不重复；查不到，一个照发，一个停下来问；写操作带编号，两个都只做一遍。</p>
       <p>
         <img src="https://img.shields.io/badge/Python-3776ab?style=flat-square&logo=python&logoColor=white" alt="Python">
-        <img src="https://img.shields.io/badge/真实运行-80_次-0ea5e9?style=flat-square" alt="80 次真实运行">
+        <img src="https://img.shields.io/badge/真实运行-140_次-b83a2a?style=flat-square" alt="140 次真实运行">
       </p>
     </td>
     <td width="33%" valign="top">
+      <a href="https://github.com/Scofieldsu/skill-eval-reports"><img src="https://raw.githubusercontent.com/Scofieldsu/skill-eval-reports/main/docs/images/banner.svg" alt="Skill 实测报告的横幅"></a>
       <h3><a href="https://github.com/Scofieldsu/skill-eval-reports">Skill 实测报告</a></h3>
       <p><b>装上热门 Skill，Agent 真的变强了吗？</b></p>
-      <p>同样的任务，装和不装各跑几遍，用隐藏测试判分，花费也算上。第一期测 superpowers 和 gstack 的调试 Skill：看不出更好，看得出更贵。</p>
+      <p>同样的任务，装和不装各跑几遍，用隐藏测试判分，花费也算上。两期测了 superpowers 和 gstack 的四个 Skill：看不出更好，看得出更贵。附一份「测你自己的 Skill」指南。</p>
       <p>
         <img src="https://img.shields.io/badge/Python-3776ab?style=flat-square&logo=python&logoColor=white" alt="Python">
-        <img src="https://img.shields.io/badge/真实运行-36_次-0ea5e9?style=flat-square" alt="36 次真实运行">
+        <img src="https://img.shields.io/badge/真实运行-72_次-b83a2a?style=flat-square" alt="72 次真实运行">
       </p>
     </td>
     <td width="33%" valign="top">
+      <a href="https://github.com/Scofieldsu/agent-eval-handbook"><img src="https://raw.githubusercontent.com/Scofieldsu/agent-eval-handbook/main/docs/images/banner.svg" alt="Agent 评测实战手册的横幅"></a>
       <h3><a href="https://github.com/Scofieldsu/agent-eval-handbook">Agent 评测实战手册</a></h3>
       <p><b>Agent 说做完了，怎么知道真的做完了？</b></p>
-      <p>七章中文手册，从看账本、定红线，到校准 AI 裁判。每章一个能直接跑的例子，不用装依赖，也不用 API key。</p>
+      <p>九章中文手册，从看账本、定红线，到校准 AI 裁判。每章有例子、图和练习，还有拷走就能用的起步工程和模板，不用 API key。</p>
       <p>
         <img src="https://img.shields.io/badge/Python-3776ab?style=flat-square&logo=python&logoColor=white" alt="Python">
-        <img src="https://img.shields.io/badge/依赖-0-22c55e?style=flat-square" alt="零依赖">
+        <img src="https://img.shields.io/badge/依赖-0-3f4d49?style=flat-square" alt="零依赖">
       </p>
     </td>
   </tr>
@@ -133,10 +136,10 @@
 
 <p align="center">
   <a href="https://scofieldsu.github.io/2026/12/26/Agent%E8%A2%AB%E6%89%93%E6%96%AD%E4%BB%A5%E5%90%8E%E4%BC%9A%E4%B8%8D%E4%BC%9A%E6%8A%8A%E5%90%8C%E4%B8%80%E4%BB%B6%E4%BA%8B%E5%86%8D%E5%81%9A%E4%B8%80%E9%81%8D/">Agent 被打断以后，会不会把同一件事再做一遍</a><br>
-  <a href="https://scofieldsu.github.io/2026/12/26/%E6%B5%8BAgent%E5%85%88%E7%9C%8B%E8%B4%A6%E6%9C%AC%E5%86%8D%E5%90%AC%E5%AE%83%E8%AF%B4/">测 Agent，先看账本，再听它说</a><br>
-  <a href="https://scofieldsu.github.io/2026/12/26/%E8%A3%85%E4%BA%86%E7%83%AD%E9%97%A8Skill%EF%BC%8CAgent%E7%9C%9F%E7%9A%84%E5%8F%98%E5%BC%BA%E4%BA%86%E5%90%97/">装了热门 Skill，Agent 真的变强了吗</a><br>
-  <a href="https://scofieldsu.github.io/2026/12/26/%E5%81%87%E7%8E%AF%E5%A2%83%E5%A4%AA%E5%AE%BD%E6%9D%BE%EF%BC%8C%E6%B5%8B%E8%AF%95%E5%85%A8%E7%BB%BF%E4%B9%9F%E6%B2%A1%E7%94%A8/">假环境太宽松，测试全绿也没用</a><br>
-  <a href="https://scofieldsu.github.io/2026/12/26/AI%E8%A3%81%E5%88%A4%E4%B8%8A%E5%B2%97%E5%89%8D%EF%BC%8C%E5%85%88%E8%80%83%E5%AE%83%E4%B8%80%E6%AC%A1/">AI 裁判上岗前，先考它一次</a><br>
+  <a href="https://scofieldsu.github.io/2026/12/19/AI%E8%A3%81%E5%88%A4%E4%B8%8A%E5%B2%97%E5%89%8D%EF%BC%8C%E5%85%88%E8%80%83%E5%AE%83%E4%B8%80%E6%AC%A1/">AI 裁判上岗前，先考它一次</a><br>
+  <a href="https://scofieldsu.github.io/2026/12/14/%E5%81%87%E7%8E%AF%E5%A2%83%E5%A4%AA%E5%AE%BD%E6%9D%BE%EF%BC%8C%E6%B5%8B%E8%AF%95%E5%85%A8%E7%BB%BF%E4%B9%9F%E6%B2%A1%E7%94%A8/">假环境太宽松，测试全绿也没用</a><br>
+  <a href="https://scofieldsu.github.io/2026/12/09/%E5%92%8CAI%E4%B8%80%E8%B5%B7%E5%81%9A%E5%AE%8C%E4%B8%80%E4%B8%AA%E5%AE%89%E5%8D%93%E5%B0%8F%E6%B8%B8%E6%88%8F/">和 AI 一起做完一个安卓小游戏</a><br>
+  <a href="https://scofieldsu.github.io/2026/12/05/%E7%BB%99AI%E4%B8%80%E4%B8%AA%E8%83%BD%E8%87%AA%E5%B7%B1%E7%9C%8B%E7%BB%93%E6%9E%9C%E7%9A%84%E5%8A%9E%E6%B3%95/">给 AI 一个能自己看结果的办法</a><br>
   <sub><a href="https://scofieldsu.github.io/">更多文章在博客</a></sub>
 </p>
 
