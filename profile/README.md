@@ -49,7 +49,7 @@
       <a href="https://github.com/Scofieldsu/agent-eval-handbook"><img src="https://raw.githubusercontent.com/Scofieldsu/agent-eval-handbook/main/docs/images/banner.svg" alt="Agent 评测实战手册的横幅"></a>
       <h3><a href="https://github.com/Scofieldsu/agent-eval-handbook">Agent 评测实战手册</a></h3>
       <p><b>Agent 说做完了，怎么知道真的做完了？</b></p>
-      <p>九章中文手册，从看账本、定红线，到校准 AI 裁判。每章有例子、图和练习，还有拷走就能用的起步工程和模板，不用 API key。</p>
+      <p>九章中文手册，从看账本、定红线，到校准 AI 裁判。前七章都有能跑的例子和练习，还有拷走就能用的起步工程和模板，不用 API key。</p>
       <p>
         <img src="https://img.shields.io/badge/Python-3776ab?style=flat-square&logo=python&logoColor=white" alt="Python">
         <img src="https://img.shields.io/badge/依赖-0-3f4d49?style=flat-square" alt="零依赖">
