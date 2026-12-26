@@ -20,6 +20,43 @@
 
 <br>
 
+<h3 align="center">Agent 评测</h3>
+<p align="center"><sub>AGENT EVALS</sub></p>
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <h3><a href="https://github.com/Scofieldsu/agent-interrupt-eval">Agent 中断恢复评测</a></h3>
+      <p><b>发消息发到一半被打断，说「继续」会不会再发一遍？</b></p>
+      <p>启动真实的 Claude Code 和 Codex，在准确的那一刻打断，恢复后只看账本判分。能查到发没发过，就几乎不重复；查不到，一个照发，一个停下来问。</p>
+      <p>
+        <img src="https://img.shields.io/badge/Python-3776ab?style=flat-square&logo=python&logoColor=white" alt="Python">
+        <img src="https://img.shields.io/badge/真实运行-80_次-0ea5e9?style=flat-square" alt="80 次真实运行">
+      </p>
+    </td>
+    <td width="33%" valign="top">
+      <h3><a href="https://github.com/Scofieldsu/skill-eval-reports">Skill 实测报告</a></h3>
+      <p><b>装上热门 Skill，Agent 真的变强了吗？</b></p>
+      <p>同样的任务，装和不装各跑几遍，用隐藏测试判分，花费也算上。第一期测 superpowers 和 gstack 的调试 Skill：看不出更好，看得出更贵。</p>
+      <p>
+        <img src="https://img.shields.io/badge/Python-3776ab?style=flat-square&logo=python&logoColor=white" alt="Python">
+        <img src="https://img.shields.io/badge/真实运行-36_次-0ea5e9?style=flat-square" alt="36 次真实运行">
+      </p>
+    </td>
+    <td width="33%" valign="top">
+      <h3><a href="https://github.com/Scofieldsu/agent-eval-handbook">Agent 评测实战手册</a></h3>
+      <p><b>Agent 说做完了，怎么知道真的做完了？</b></p>
+      <p>七章中文手册，从看账本、定红线，到校准 AI 裁判。每章一个能直接跑的例子，不用装依赖，也不用 API key。</p>
+      <p>
+        <img src="https://img.shields.io/badge/Python-3776ab?style=flat-square&logo=python&logoColor=white" alt="Python">
+        <img src="https://img.shields.io/badge/依赖-0-22c55e?style=flat-square" alt="零依赖">
+      </p>
+    </td>
+  </tr>
+</table>
+
+<br>
+
 <h3 align="center">最近做的东西</h3>
 <p align="center"><sub>RECENT WORK</sub></p>
 
@@ -53,7 +90,7 @@
       <a href="https://github.com/Scofieldsu/at-web"><img src="https://raw.githubusercontent.com/Scofieldsu/.github/main/profile/assets/projects/at-web.webp" alt="AT Web 控制台在四套主题下的页面"></a>
       <h3><a href="https://github.com/Scofieldsu/at-web">AT Web</a></h3>
       <p><b>通用自动化测试平台框架，克隆下来就能跑。</b></p>
-      <p>24 个页面、四套主题、SSE 实时日志，任务从排队一路跑到出报告。执行能力抽象成可插拔的引擎接口，接入真实能力只需实现一个类。</p>
+      <p>25 个页面、四套主题、SSE 实时日志，任务从排队一路跑到出报告。引擎可插拔，接入真实能力只需实现一个类；自带 Agent 评测：假系统记账，代码判分，每条用例重复跑。</p>
       <p>
         <img src="https://img.shields.io/badge/Vue_3-42b883?style=flat-square&logo=vuedotjs&logoColor=white" alt="Vue 3">
         <img src="https://img.shields.io/badge/TypeScript-3178c6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
@@ -88,6 +125,20 @@
     </td>
   </tr>
 </table>
+
+<br>
+
+<h3 align="center">最近写的</h3>
+<p align="center"><sub>WRITING</sub></p>
+
+<p align="center">
+  <a href="https://scofieldsu.github.io/2026/12/26/Agent%E8%A2%AB%E6%89%93%E6%96%AD%E4%BB%A5%E5%90%8E%E4%BC%9A%E4%B8%8D%E4%BC%9A%E6%8A%8A%E5%90%8C%E4%B8%80%E4%BB%B6%E4%BA%8B%E5%86%8D%E5%81%9A%E4%B8%80%E9%81%8D/">Agent 被打断以后，会不会把同一件事再做一遍</a><br>
+  <a href="https://scofieldsu.github.io/2026/12/26/%E6%B5%8BAgent%E5%85%88%E7%9C%8B%E8%B4%A6%E6%9C%AC%E5%86%8D%E5%90%AC%E5%AE%83%E8%AF%B4/">测 Agent，先看账本，再听它说</a><br>
+  <a href="https://scofieldsu.github.io/2026/12/26/%E8%A3%85%E4%BA%86%E7%83%AD%E9%97%A8Skill%EF%BC%8CAgent%E7%9C%9F%E7%9A%84%E5%8F%98%E5%BC%BA%E4%BA%86%E5%90%97/">装了热门 Skill，Agent 真的变强了吗</a><br>
+  <a href="https://scofieldsu.github.io/2026/12/26/%E5%81%87%E7%8E%AF%E5%A2%83%E5%A4%AA%E5%AE%BD%E6%9D%BE%EF%BC%8C%E6%B5%8B%E8%AF%95%E5%85%A8%E7%BB%BF%E4%B9%9F%E6%B2%A1%E7%94%A8/">假环境太宽松，测试全绿也没用</a><br>
+  <a href="https://scofieldsu.github.io/2026/12/26/AI%E8%A3%81%E5%88%A4%E4%B8%8A%E5%B2%97%E5%89%8D%EF%BC%8C%E5%85%88%E8%80%83%E5%AE%83%E4%B8%80%E6%AC%A1/">AI 裁判上岗前，先考它一次</a><br>
+  <sub><a href="https://scofieldsu.github.io/">更多文章在博客</a></sub>
+</p>
 
 <br>
 
